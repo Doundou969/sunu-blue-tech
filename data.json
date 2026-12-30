@@ -1,16 +1,16 @@
 {
   "meta": {
     "version": "4.2",
-    "generated_at": "2026-12-29T22:57:06.521829Z",
+    "generated_at": "2026-12-30T04:02:10.935616Z",
     "total_zones": 18,
     "sources": [
       "copernicus"
     ]
   },
   "stats": {
-    "score_moyen": 7.96,
-    "score_max": 8.8,
-    "score_min": 6.9,
+    "score_moyen": 7.32,
+    "score_max": 8.2,
+    "score_min": 6.1,
     "zones_danger": [],
     "zones_count": {
       "danger": 0,
@@ -28,63 +28,52 @@
       "lon": -16.65,
       "openweather": {
         "source": "openweather",
-        "temp_air": 20.02,
-        "wind_speed": 2.06,
-        "wave_height": 0.11,
-        "humidity": 73,
+        "temp_air": 19.02,
+        "wind_speed": 3.09,
+        "wave_height": 0.24,
+        "humidity": 34,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:55:31.355597"
+        "timestamp": "2026-12-30T04:00:27.225429"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.156,
-        "current_u": -0.017,
-        "current_v": -0.155,
-        "timestamp": "2026-12-29T22:55:31.266423"
+        "current_speed": 0.168,
+        "current_u": -0.026,
+        "current_v": -0.166,
+        "timestamp": "2026-12-30T04:00:27.068487"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 7.7,
+        "peche_score": 7.0,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.11,
-        "temp": 20.02,
-        "current": 0.156
+        "wave": 0.24,
+        "temp": 19.02,
+        "current": 0.168
       },
-      "updated_at": "2026-12-29T22:56:00.496685",
+      "updated_at": "2026-12-30T04:01:02.111662",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.22,
-          "wind_ms": 7.0,
-          "wind_kn": 13.6,
-          "temp": 22.5,
-          "pop": 0,
-          "uvi": 7.2,
-          "peche_score": 6.7,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798635600,
-          "wave": 1.35,
-          "wind_ms": 7.4,
-          "wind_kn": 14.3,
-          "temp": 22.0,
+          "wave": 1.42,
+          "wind_ms": 7.6,
+          "wind_kn": 14.7,
+          "temp": 22.4,
           "pop": 0,
           "uvi": 7.2,
-          "peche_score": 6.4,
+          "peche_score": 6.3,
           "securite_code": "caution"
         },
         {
           "dt": 1798722000,
-          "wave": 1.22,
-          "wind_ms": 7,
-          "wind_kn": 13.6,
-          "temp": 20.2,
+          "wave": 1.18,
+          "wind_ms": 6.9,
+          "wind_kn": 13.4,
+          "temp": 20.7,
           "pop": 0,
           "uvi": 7.0,
-          "peche_score": 6.3,
+          "peche_score": 6.5,
           "securite_code": "caution"
         },
         {
@@ -100,13 +89,13 @@
         },
         {
           "dt": 1798894800,
-          "wave": 0.81,
-          "wind_ms": 5.7,
-          "wind_kn": 11.1,
+          "wave": 0.85,
+          "wind_ms": 5.9,
+          "wind_kn": 11.4,
           "temp": 23.1,
           "pop": 0,
           "uvi": 5.5,
-          "peche_score": 7.7,
+          "peche_score": 7.6,
           "securite_code": "safe"
         },
         {
@@ -130,6 +119,17 @@
           "uvi": 6,
           "peche_score": 6.1,
           "securite_code": "warning"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.3,
+          "wind_ms": 7.2,
+          "wind_kn": 14.1,
+          "temp": 24.8,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 6.9,
+          "securite_code": "caution"
         }
       ]
     },
@@ -141,63 +141,52 @@
       "lon": -16.5,
       "openweather": {
         "source": "openweather",
-        "temp_air": 20.01,
-        "wind_speed": 2.06,
-        "wave_height": 0.11,
-        "humidity": 73,
+        "temp_air": 19.01,
+        "wind_speed": 3.09,
+        "wave_height": 0.24,
+        "humidity": 34,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:55:31.324141"
+        "timestamp": "2026-12-30T04:00:27.213166"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.123,
-        "current_u": -0.05,
-        "current_v": -0.112,
-        "timestamp": "2026-12-29T22:55:31.268870"
+        "current_speed": 0.136,
+        "current_u": -0.06,
+        "current_v": -0.123,
+        "timestamp": "2026-12-30T04:00:27.069591"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 7.7,
+        "peche_score": 7.0,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.11,
-        "temp": 20.01,
-        "current": 0.123
+        "wave": 0.24,
+        "temp": 19.01,
+        "current": 0.136
       },
-      "updated_at": "2026-12-29T22:56:03.658702",
+      "updated_at": "2026-12-30T04:01:02.053777",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.95,
-          "wind_ms": 6.2,
-          "wind_kn": 12.0,
-          "temp": 23.7,
-          "pop": 0,
-          "uvi": 7.3,
-          "peche_score": 7.5,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 1.15,
-          "wind_ms": 6.8,
-          "wind_kn": 13.2,
-          "temp": 23.6,
+          "wave": 1.27,
+          "wind_ms": 7.2,
+          "wind_kn": 13.9,
+          "temp": 23.9,
           "pop": 0,
           "uvi": 7.4,
-          "peche_score": 7.1,
+          "peche_score": 6.9,
           "securite_code": "caution"
         },
         {
           "dt": 1798722000,
-          "wave": 1.32,
-          "wind_ms": 7.3,
-          "wind_kn": 14.2,
-          "temp": 21.2,
+          "wave": 1.25,
+          "wind_ms": 7.1,
+          "wind_kn": 13.8,
+          "temp": 22.4,
           "pop": 0,
           "uvi": 7.1,
-          "peche_score": 6.3,
+          "peche_score": 6.7,
           "securite_code": "caution"
         },
         {
@@ -243,6 +232,17 @@
           "uvi": 5,
           "peche_score": 7.3,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.3,
+          "wind_ms": 7.2,
+          "wind_kn": 14.1,
+          "temp": 26.4,
+          "pop": 0,
+          "uvi": 5,
+          "peche_score": 6.6,
+          "securite_code": "caution"
         }
       ]
     },
@@ -254,64 +254,53 @@
       "lon": -16.48,
       "openweather": {
         "source": "openweather",
-        "temp_air": 20.01,
-        "wind_speed": 2.06,
-        "wave_height": 0.11,
-        "humidity": 73,
+        "temp_air": 19.01,
+        "wind_speed": 3.09,
+        "wave_height": 0.24,
+        "humidity": 34,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:55:31.323900"
+        "timestamp": "2026-12-30T04:00:27.231938"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.078,
-        "current_u": -0.054,
-        "current_v": -0.057,
-        "timestamp": "2026-12-29T22:55:31.270640"
+        "current_speed": 0.089,
+        "current_u": -0.06,
+        "current_v": -0.065,
+        "timestamp": "2026-12-30T04:00:27.070790"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 7.2,
-        "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.11,
-        "temp": 20.01,
-        "current": 0.078
+        "peche_score": 6.5,
+        "peche_texte": "🎣 Conditions acceptables",
+        "wave": 0.24,
+        "temp": 19.01,
+        "current": 0.089
       },
-      "updated_at": "2026-12-29T22:56:00.591557",
+      "updated_at": "2026-12-30T04:01:02.255578",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.84,
+          "dt": 1798635600,
+          "wave": 0.83,
           "wind_ms": 5.8,
           "wind_kn": 11.3,
-          "temp": 28.9,
+          "temp": 29.3,
           "pop": 0,
-          "uvi": 7.2,
+          "uvi": 7.0,
           "peche_score": 7.1,
           "securite_code": "safe"
         },
         {
-          "dt": 1798635600,
-          "wave": 0.81,
-          "wind_ms": 5.7,
-          "wind_kn": 11.1,
-          "temp": 26.1,
-          "pop": 0,
-          "uvi": 7.0,
-          "peche_score": 7.7,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798722000,
-          "wave": 1.03,
-          "wind_ms": 6.4,
-          "wind_kn": 12.5,
-          "temp": 24.9,
+          "wave": 0.99,
+          "wind_ms": 6.3,
+          "wind_kn": 12.3,
+          "temp": 28.4,
           "pop": 0,
           "uvi": 6.9,
-          "peche_score": 7.4,
-          "securite_code": "caution"
+          "peche_score": 6.9,
+          "securite_code": "safe"
         },
         {
           "dt": 1798808400,
@@ -356,6 +345,17 @@
           "uvi": 5,
           "peche_score": 7.2,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.05,
+          "wind_ms": 6.5,
+          "wind_kn": 12.7,
+          "temp": 27.9,
+          "pop": 0,
+          "uvi": 5,
+          "peche_score": 6.8,
+          "securite_code": "caution"
         }
       ]
     },
@@ -367,63 +367,52 @@
       "lon": -16.55,
       "openweather": {
         "source": "openweather",
-        "temp_air": 19.97,
-        "wind_speed": 4.9,
-        "wave_height": 0.6,
-        "humidity": 58,
+        "temp_air": 18.61,
+        "wind_speed": 5.3,
+        "wave_height": 0.7,
+        "humidity": 53,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:55:31.349531"
+        "timestamp": "2026-12-30T04:00:27.190647"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.112,
-        "current_u": -0.107,
-        "current_v": -0.033,
-        "timestamp": "2026-12-29T22:55:31.272191"
+        "current_speed": 0.121,
+        "current_u": -0.113,
+        "current_v": -0.045,
+        "timestamp": "2026-12-30T04:00:27.071744"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 6.9,
+        "peche_score": 6.1,
         "peche_texte": "🎣 Conditions acceptables",
-        "wave": 0.6,
-        "temp": 19.97,
-        "current": 0.112
+        "wave": 0.7,
+        "temp": 18.61,
+        "current": 0.121
       },
-      "updated_at": "2026-12-29T22:56:00.450846",
+      "updated_at": "2026-12-30T04:01:02.403050",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.88,
-          "wind_ms": 5.9,
-          "wind_kn": 11.5,
-          "temp": 26.7,
-          "pop": 0,
-          "uvi": 7.4,
-          "peche_score": 7.4,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.97,
-          "wind_ms": 6.2,
-          "wind_kn": 12.2,
-          "temp": 22.7,
+          "wave": 1.09,
+          "wind_ms": 6.6,
+          "wind_kn": 12.9,
+          "temp": 26.9,
           "pop": 0,
           "uvi": 7.5,
-          "peche_score": 7.3,
-          "securite_code": "safe"
+          "peche_score": 7.0,
+          "securite_code": "caution"
         },
         {
           "dt": 1798722000,
           "wave": 1.01,
           "wind_ms": 6.4,
           "wind_kn": 12.4,
-          "temp": 20.7,
+          "temp": 25.8,
           "pop": 0,
           "uvi": 7.1,
-          "peche_score": 6.9,
+          "peche_score": 7.3,
           "securite_code": "caution"
         },
         {
@@ -469,6 +458,17 @@
           "uvi": 6,
           "peche_score": 6.9,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.26,
+          "wind_ms": 7.1,
+          "wind_kn": 13.9,
+          "temp": 26.6,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 6.6,
+          "securite_code": "caution"
         }
       ]
     },
@@ -480,49 +480,38 @@
       "lon": -16.7,
       "openweather": {
         "source": "openweather",
-        "temp_air": 21.47,
-        "wind_speed": 4.46,
-        "wave_height": 0.49,
-        "humidity": 59,
+        "temp_air": 19.92,
+        "wind_speed": 5.3,
+        "wave_height": 0.7,
+        "humidity": 58,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:55:31.318223"
+        "timestamp": "2026-12-30T04:00:27.209613"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.144,
-        "current_u": -0.135,
-        "current_v": -0.05,
-        "timestamp": "2026-12-29T22:55:31.274796"
+        "current_speed": 0.15,
+        "current_u": -0.136,
+        "current_v": -0.063,
+        "timestamp": "2026-12-30T04:00:27.073121"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 7.8,
-        "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.49,
-        "temp": 21.47,
-        "current": 0.144
+        "peche_score": 6.7,
+        "peche_texte": "🎣 Conditions acceptables",
+        "wave": 0.7,
+        "temp": 19.92,
+        "current": 0.15
       },
-      "updated_at": "2026-12-29T22:56:00.591640",
+      "updated_at": "2026-12-30T04:01:01.901559",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.99,
-          "wind_ms": 6.3,
-          "wind_kn": 12.3,
-          "temp": 23.5,
-          "pop": 0,
-          "uvi": 7.3,
-          "peche_score": 7.4,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 1.06,
-          "wind_ms": 6.5,
-          "wind_kn": 12.7,
-          "temp": 22.4,
+          "wave": 1.11,
+          "wind_ms": 6.7,
+          "wind_kn": 13.0,
+          "temp": 23.3,
           "pop": 0,
           "uvi": 7.5,
           "peche_score": 7.1,
@@ -530,10 +519,10 @@
         },
         {
           "dt": 1798722000,
-          "wave": 0.91,
-          "wind_ms": 6.0,
-          "wind_kn": 11.8,
-          "temp": 20.4,
+          "wave": 1.0,
+          "wind_ms": 6.3,
+          "wind_kn": 12.3,
+          "temp": 21.6,
           "pop": 0,
           "uvi": 7.2,
           "peche_score": 7.0,
@@ -582,6 +571,17 @@
           "uvi": 5,
           "peche_score": 6.8,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.01,
+          "wind_ms": 6.4,
+          "wind_kn": 12.4,
+          "temp": 27.7,
+          "pop": 0,
+          "uvi": 5,
+          "peche_score": 7.0,
+          "securite_code": "caution"
         }
       ]
     },
@@ -593,64 +593,53 @@
       "lon": -17.35,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.54,
-        "wind_speed": 7.05,
-        "wave_height": 1.23,
-        "humidity": 71,
-        "weather_id": 801,
-        "timestamp": "2026-12-29T22:55:31.333977"
+        "temp_air": 22.43,
+        "wind_speed": 7.29,
+        "wave_height": 1.32,
+        "humidity": 74,
+        "weather_id": 800,
+        "timestamp": "2026-12-30T04:00:27.216216"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.217,
-        "current_u": -0.201,
-        "current_v": -0.081,
-        "timestamp": "2026-12-29T22:55:31.276331"
+        "current_speed": 0.206,
+        "current_u": -0.199,
+        "current_v": -0.05,
+        "timestamp": "2026-12-30T04:00:27.073951"
       },
       "indices": {
         "securite_texte": "🟡 VIGILANCE — Mer légèrement agitée",
         "securite_code": "caution",
-        "peche_score": 7.6,
-        "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 1.23,
-        "temp": 23.54,
-        "current": 0.217
+        "peche_score": 6.9,
+        "peche_texte": "🎣 Conditions acceptables",
+        "wave": 1.32,
+        "temp": 22.43,
+        "current": 0.206
       },
-      "updated_at": "2026-12-29T22:56:00.636352",
+      "updated_at": "2026-12-30T04:01:02.111720",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.77,
-          "wind_ms": 8.5,
-          "wind_kn": 16.4,
-          "temp": 24.6,
+          "dt": 1798635600,
+          "wave": 1.57,
+          "wind_ms": 8.0,
+          "wind_kn": 15.5,
+          "temp": 24.2,
           "pop": 0,
-          "uvi": 7.6,
-          "peche_score": 6.0,
+          "uvi": 7.7,
+          "peche_score": 6.3,
           "securite_code": "warning"
         },
         {
-          "dt": 1798635600,
-          "wave": 1.49,
-          "wind_ms": 7.8,
-          "wind_kn": 15.1,
-          "temp": 21.7,
-          "pop": 0,
-          "uvi": 7.7,
-          "peche_score": 6.0,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798722000,
-          "wave": 1.5,
-          "wind_ms": 7.8,
-          "wind_kn": 15.1,
-          "temp": 21.5,
+          "wave": 1.68,
+          "wind_ms": 8.2,
+          "wind_kn": 16.0,
+          "temp": 24.2,
           "pop": 0,
           "uvi": 7.4,
-          "peche_score": 6.0,
-          "securite_code": "caution"
+          "peche_score": 6.1,
+          "securite_code": "warning"
         },
         {
           "dt": 1798808400,
@@ -695,6 +684,17 @@
           "uvi": 6,
           "peche_score": 5.9,
           "securite_code": "warning"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.81,
+          "wind_ms": 8.6,
+          "wind_kn": 16.6,
+          "temp": 22.5,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 5.5,
+          "securite_code": "warning"
         }
       ]
     },
@@ -706,63 +706,52 @@
       "lon": -17.65,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.14,
-        "wind_speed": 5.14,
-        "wave_height": 0.66,
-        "humidity": 68,
+        "temp_air": 22.14,
+        "wind_speed": 4.12,
+        "wave_height": 0.42,
+        "humidity": 78,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:56:04.703848"
+        "timestamp": "2026-12-30T04:01:04.285759"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.119,
-        "current_u": -0.093,
-        "current_v": 0.075,
-        "timestamp": "2026-12-29T22:56:04.660976"
+        "current_speed": 0.131,
+        "current_u": -0.086,
+        "current_v": 0.098,
+        "timestamp": "2026-12-30T04:01:03.404865"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.3,
+        "peche_score": 8.2,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.66,
-        "temp": 23.14,
-        "current": 0.119
+        "wave": 0.42,
+        "temp": 22.14,
+        "current": 0.131
       },
-      "updated_at": "2026-12-29T22:56:34.058953",
+      "updated_at": "2026-12-30T04:01:36.726984",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.85,
-          "wind_ms": 8.6,
-          "wind_kn": 16.8,
-          "temp": 24.7,
-          "pop": 0,
-          "uvi": 7.7,
-          "peche_score": 5.8,
-          "securite_code": "warning"
-        },
-        {
           "dt": 1798635600,
-          "wave": 1.17,
-          "wind_ms": 6.9,
-          "wind_kn": 13.4,
-          "temp": 21.5,
+          "wave": 1.29,
+          "wind_ms": 7.2,
+          "wind_kn": 14.0,
+          "temp": 24.3,
           "pop": 0,
           "uvi": 7.8,
-          "peche_score": 6.7,
+          "peche_score": 6.9,
           "securite_code": "caution"
         },
         {
           "dt": 1798722000,
-          "wave": 1.24,
-          "wind_ms": 7.1,
-          "wind_kn": 13.7,
-          "temp": 22.0,
+          "wave": 1.37,
+          "wind_ms": 7.4,
+          "wind_kn": 14.5,
+          "temp": 24.4,
           "pop": 0,
           "uvi": 7.5,
-          "peche_score": 6.6,
+          "peche_score": 6.8,
           "securite_code": "caution"
         },
         {
@@ -808,6 +797,17 @@
           "uvi": 6,
           "peche_score": 5.8,
           "securite_code": "warning"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 2.09,
+          "wind_ms": 9.2,
+          "wind_kn": 17.8,
+          "temp": 21.9,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 4.9,
+          "securite_code": "warning"
         }
       ]
     },
@@ -819,64 +819,53 @@
       "lon": -17.44,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.49,
-        "wind_speed": 5.14,
-        "wave_height": 0.66,
-        "humidity": 70,
+        "temp_air": 22.38,
+        "wind_speed": 4.12,
+        "wave_height": 0.42,
+        "humidity": 77,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:56:04.716648"
+        "timestamp": "2026-12-30T04:01:04.259077"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.05,
-        "current_u": 0.041,
-        "current_v": -0.029,
-        "timestamp": "2026-12-29T22:56:04.662699"
+        "current_speed": 0.017,
+        "current_u": 0.002,
+        "current_v": 0.017,
+        "timestamp": "2026-12-30T04:01:03.405752"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 7.9,
+        "peche_score": 7.6,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.66,
-        "temp": 23.49,
-        "current": 0.05
+        "wave": 0.42,
+        "temp": 22.38,
+        "current": 0.017
       },
-      "updated_at": "2026-12-29T22:56:34.520324",
+      "updated_at": "2026-12-30T04:01:36.338045",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.23,
-          "wind_ms": 7.0,
-          "wind_kn": 13.7,
-          "temp": 27.3,
-          "pop": 0,
-          "uvi": 7.6,
-          "peche_score": 6.6,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.86,
-          "wind_ms": 5.9,
-          "wind_kn": 11.4,
-          "temp": 25.2,
+          "wave": 0.9,
+          "wind_ms": 6.0,
+          "wind_kn": 11.7,
+          "temp": 26.0,
           "pop": 0,
           "uvi": 7.7,
-          "peche_score": 7.7,
+          "peche_score": 7.5,
           "securite_code": "safe"
         },
         {
           "dt": 1798722000,
-          "wave": 0.91,
-          "wind_ms": 6.1,
-          "wind_kn": 11.8,
-          "temp": 23.1,
+          "wave": 1.05,
+          "wind_ms": 6.5,
+          "wind_kn": 12.7,
+          "temp": 25.7,
           "pop": 0,
           "uvi": 7.4,
-          "peche_score": 7.5,
-          "securite_code": "safe"
+          "peche_score": 7.2,
+          "securite_code": "caution"
         },
         {
           "dt": 1798808400,
@@ -921,6 +910,17 @@
           "uvi": 6,
           "peche_score": 6.2,
           "securite_code": "warning"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.9,
+          "wind_ms": 8.8,
+          "wind_kn": 17.0,
+          "temp": 23.3,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 5.5,
+          "securite_code": "warning"
         }
       ]
     },
@@ -932,63 +932,52 @@
       "lon": -17.38,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.54,
-        "wind_speed": 5.14,
-        "wave_height": 0.66,
-        "humidity": 70,
+        "temp_air": 22.43,
+        "wind_speed": 4.12,
+        "wave_height": 0.42,
+        "humidity": 77,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:56:04.724305"
+        "timestamp": "2026-12-30T04:01:03.838934"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.117,
-        "current_u": 0.094,
-        "current_v": -0.07,
-        "timestamp": "2026-12-29T22:56:04.664195"
+        "current_speed": 0.061,
+        "current_u": 0.052,
+        "current_v": -0.031,
+        "timestamp": "2026-12-30T04:01:03.406832"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.5,
+        "peche_score": 7.8,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.66,
-        "temp": 23.54,
-        "current": 0.117
+        "wave": 0.42,
+        "temp": 22.43,
+        "current": 0.061
       },
-      "updated_at": "2026-12-29T22:56:34.568963",
+      "updated_at": "2026-12-30T04:01:36.758176",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.1,
-          "wind_ms": 6.7,
-          "wind_kn": 13.0,
-          "temp": 24.9,
-          "pop": 0,
-          "uvi": 7.6,
-          "peche_score": 7.3,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.88,
-          "wind_ms": 6.0,
-          "wind_kn": 11.6,
-          "temp": 23.0,
+          "wave": 0.83,
+          "wind_ms": 5.8,
+          "wind_kn": 11.3,
+          "temp": 24.5,
           "pop": 0,
           "uvi": 7.7,
-          "peche_score": 7.5,
+          "peche_score": 7.9,
           "securite_code": "safe"
         },
         {
           "dt": 1798722000,
-          "wave": 0.79,
-          "wind_ms": 5.7,
-          "wind_kn": 11.0,
-          "temp": 22.6,
+          "wave": 0.97,
+          "wind_ms": 6.2,
+          "wind_kn": 12.1,
+          "temp": 24.5,
           "pop": 0,
           "uvi": 7.4,
-          "peche_score": 7.7,
+          "peche_score": 7.6,
           "securite_code": "safe"
         },
         {
@@ -1034,6 +1023,17 @@
           "uvi": 6,
           "peche_score": 6.5,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.7,
+          "wind_ms": 8.3,
+          "wind_kn": 16.1,
+          "temp": 24.8,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 6.1,
+          "securite_code": "warning"
         }
       ]
     },
@@ -1045,63 +1045,52 @@
       "lon": -17.4,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.45,
-        "wind_speed": 5.14,
-        "wave_height": 0.66,
-        "humidity": 70,
+        "temp_air": 22.34,
+        "wind_speed": 4.12,
+        "wave_height": 0.42,
+        "humidity": 77,
         "weather_id": 800,
-        "timestamp": "2026-12-29T22:56:04.729510"
+        "timestamp": "2026-12-30T04:01:03.948812"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.08,
-        "current_u": -0.064,
-        "current_v": -0.049,
-        "timestamp": "2026-12-29T22:56:04.665825"
+        "current_speed": 0.071,
+        "current_u": -0.071,
+        "current_v": -0.006,
+        "timestamp": "2026-12-30T04:01:03.407685"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 7.9,
+        "peche_score": 7.8,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.66,
-        "temp": 23.45,
-        "current": 0.08
+        "wave": 0.42,
+        "temp": 22.34,
+        "current": 0.071
       },
-      "updated_at": "2026-12-29T22:56:34.358364",
+      "updated_at": "2026-12-30T04:01:36.499928",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.47,
-          "wind_ms": 7.7,
-          "wind_kn": 15.0,
-          "temp": 27.5,
-          "pop": 0,
-          "uvi": 7.6,
-          "peche_score": 6.0,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798635600,
-          "wave": 1.05,
+          "wave": 1.06,
           "wind_ms": 6.5,
           "wind_kn": 12.7,
-          "temp": 25.3,
+          "temp": 26.0,
           "pop": 0,
           "uvi": 7.7,
-          "peche_score": 7.3,
+          "peche_score": 7.2,
           "securite_code": "caution"
         },
         {
           "dt": 1798722000,
-          "wave": 1.03,
-          "wind_ms": 6.5,
-          "wind_kn": 12.5,
-          "temp": 21.2,
+          "wave": 1.25,
+          "wind_ms": 7.1,
+          "wind_kn": 13.8,
+          "temp": 25.8,
           "pop": 0,
           "uvi": 7.4,
-          "peche_score": 6.9,
+          "peche_score": 6.8,
           "securite_code": "caution"
         },
         {
@@ -1147,6 +1136,17 @@
           "uvi": 6,
           "peche_score": 6.3,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.82,
+          "wind_ms": 8.6,
+          "wind_kn": 16.7,
+          "temp": 23.9,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 5.8,
+          "securite_code": "warning"
         }
       ]
     },
@@ -1158,63 +1158,52 @@
       "lon": -17.15,
       "openweather": {
         "source": "openweather",
-        "temp_air": 22.55,
-        "wind_speed": 5.13,
-        "wave_height": 0.65,
-        "humidity": 68,
-        "weather_id": 804,
-        "timestamp": "2026-12-29T22:56:04.726872"
+        "temp_air": 22.23,
+        "wind_speed": 4.85,
+        "wave_height": 0.58,
+        "humidity": 51,
+        "weather_id": 801,
+        "timestamp": "2026-12-30T04:01:04.269988"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.126,
-        "current_u": 0.007,
-        "current_v": -0.126,
-        "timestamp": "2026-12-29T22:56:04.667531"
+        "current_speed": 0.084,
+        "current_u": -0.012,
+        "current_v": -0.084,
+        "timestamp": "2026-12-30T04:01:03.408419"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.0,
+        "peche_score": 7.5,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.65,
-        "temp": 22.55,
-        "current": 0.126
+        "wave": 0.58,
+        "temp": 22.23,
+        "current": 0.084
       },
-      "updated_at": "2026-12-29T22:56:34.472810",
+      "updated_at": "2026-12-30T04:01:36.891251",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.0,
-          "wind_ms": 6.4,
-          "wind_kn": 12.4,
-          "temp": 24.9,
-          "pop": 0,
-          "uvi": 7.7,
-          "peche_score": 7.5,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 1.18,
-          "wind_ms": 6.9,
-          "wind_kn": 13.4,
-          "temp": 25.0,
+          "wave": 1.23,
+          "wind_ms": 7.0,
+          "wind_kn": 13.7,
+          "temp": 24.8,
           "pop": 0,
           "uvi": 7.9,
-          "peche_score": 7.1,
+          "peche_score": 7.0,
           "securite_code": "caution"
         },
         {
           "dt": 1798722000,
-          "wave": 1.26,
-          "wind_ms": 7.1,
-          "wind_kn": 13.8,
+          "wave": 1.23,
+          "wind_ms": 7.0,
+          "wind_kn": 13.7,
           "temp": 24.1,
           "pop": 0,
           "uvi": 7.5,
-          "peche_score": 6.9,
+          "peche_score": 7.0,
           "securite_code": "caution"
         },
         {
@@ -1230,13 +1219,13 @@
         },
         {
           "dt": 1798894800,
-          "wave": 0.64,
-          "wind_ms": 5.1,
-          "wind_kn": 9.9,
+          "wave": 0.67,
+          "wind_ms": 5.2,
+          "wind_kn": 10.1,
           "temp": 25.4,
           "pop": 25,
           "uvi": 6.9,
-          "peche_score": 8.2,
+          "peche_score": 8.1,
           "securite_code": "safe"
         },
         {
@@ -1260,6 +1249,17 @@
           "uvi": 7,
           "peche_score": 6.3,
           "securite_code": "warning"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.35,
+          "wind_ms": 7.4,
+          "wind_kn": 14.3,
+          "temp": 24.7,
+          "pop": 0,
+          "uvi": 7,
+          "peche_score": 6.8,
+          "securite_code": "caution"
         }
       ]
     },
@@ -1271,52 +1271,41 @@
       "lon": -16.85,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.01,
-        "wind_speed": 3.9,
-        "wave_height": 0.38,
-        "humidity": 51,
+        "temp_air": 22.13,
+        "wind_speed": 4.86,
+        "wave_height": 0.59,
+        "humidity": 42,
         "weather_id": 804,
-        "timestamp": "2026-12-29T22:56:04.720877"
+        "timestamp": "2026-12-30T04:01:03.826586"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.03,
-        "current_u": -0.022,
-        "current_v": 0.02,
-        "timestamp": "2026-12-29T22:56:04.669053"
+        "current_speed": 0.035,
+        "current_u": -0.023,
+        "current_v": 0.026,
+        "timestamp": "2026-12-30T04:01:03.409244"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.0,
+        "peche_score": 7.3,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.38,
-        "temp": 23.01,
-        "current": 0.03
+        "wave": 0.59,
+        "temp": 22.13,
+        "current": 0.035
       },
-      "updated_at": "2026-12-29T22:56:34.263459",
+      "updated_at": "2026-12-30T04:01:36.727888",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.0,
-          "wind_ms": 6.3,
-          "wind_kn": 12.3,
-          "temp": 25.9,
-          "pop": 0,
-          "uvi": 7.9,
-          "peche_score": 7.3,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.6,
-          "wind_ms": 4.9,
-          "wind_kn": 9.6,
+          "wave": 0.62,
+          "wind_ms": 5.0,
+          "wind_kn": 9.7,
           "temp": 26.4,
           "pop": 0,
           "uvi": 8.0,
-          "peche_score": 8.1,
+          "peche_score": 8.0,
           "securite_code": "safe"
         },
         {
@@ -1324,7 +1313,7 @@
           "wave": 0.84,
           "wind_ms": 5.8,
           "wind_kn": 11.3,
-          "temp": 26.4,
+          "temp": 26.3,
           "pop": 0,
           "uvi": 7.5,
           "peche_score": 7.6,
@@ -1373,6 +1362,17 @@
           "uvi": 6,
           "peche_score": 7.6,
           "securite_code": "safe"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.27,
+          "wind_ms": 7.2,
+          "wind_kn": 13.9,
+          "temp": 27.1,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 6.5,
+          "securite_code": "caution"
         }
       ]
     },
@@ -1384,52 +1384,41 @@
       "lon": -16.8,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.32,
-        "wind_speed": 3.47,
-        "wave_height": 0.3,
-        "humidity": 58,
-        "weather_id": 803,
-        "timestamp": "2026-12-29T22:56:35.625110"
+        "temp_air": 21.67,
+        "wind_speed": 4.63,
+        "wave_height": 0.53,
+        "humidity": 44,
+        "weather_id": 800,
+        "timestamp": "2026-12-30T04:01:38.224581"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.051,
-        "current_u": -0.024,
-        "current_v": 0.045,
-        "timestamp": "2026-12-29T22:56:35.571151"
+        "current_speed": 0.05,
+        "current_u": -0.019,
+        "current_v": 0.046,
+        "timestamp": "2026-12-30T04:01:37.893025"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.4,
+        "peche_score": 7.2,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.3,
-        "temp": 23.32,
-        "current": 0.051
+        "wave": 0.53,
+        "temp": 21.67,
+        "current": 0.05
       },
-      "updated_at": "2026-12-29T22:57:03.343328",
+      "updated_at": "2026-12-30T04:02:10.391868",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.03,
-          "wind_ms": 6.4,
-          "wind_kn": 12.5,
-          "temp": 25.8,
-          "pop": 0,
-          "uvi": 7.5,
-          "peche_score": 7.3,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.58,
-          "wind_ms": 4.8,
-          "wind_kn": 9.4,
-          "temp": 26.9,
+          "wave": 0.55,
+          "wind_ms": 4.7,
+          "wind_kn": 9.2,
+          "temp": 26.7,
           "pop": 0,
           "uvi": 8.0,
-          "peche_score": 8.0,
+          "peche_score": 8.1,
           "securite_code": "safe"
         },
         {
@@ -1437,7 +1426,7 @@
           "wave": 0.82,
           "wind_ms": 5.8,
           "wind_kn": 11.2,
-          "temp": 26.7,
+          "temp": 26.8,
           "pop": 0,
           "uvi": 7.7,
           "peche_score": 7.5,
@@ -1486,6 +1475,17 @@
           "uvi": 6,
           "peche_score": 7.5,
           "securite_code": "safe"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.2,
+          "wind_ms": 7.0,
+          "wind_kn": 13.5,
+          "temp": 27.1,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 6.7,
+          "securite_code": "caution"
         }
       ]
     },
@@ -1497,52 +1497,41 @@
       "lon": -16.65,
       "openweather": {
         "source": "openweather",
-        "temp_air": 22.97,
-        "wind_speed": 2.52,
-        "wave_height": 0.16,
-        "humidity": 53,
-        "weather_id": 804,
-        "timestamp": "2026-12-29T22:56:35.625603"
+        "temp_air": 20.58,
+        "wind_speed": 3.53,
+        "wave_height": 0.31,
+        "humidity": 45,
+        "weather_id": 800,
+        "timestamp": "2026-12-30T04:01:38.666414"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.024,
-        "current_u": -0.006,
-        "current_v": 0.023,
-        "timestamp": "2026-12-29T22:56:35.572786"
+        "current_speed": 0.023,
+        "current_u": -0.004,
+        "current_v": 0.022,
+        "timestamp": "2026-12-30T04:01:37.893871"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.3,
-        "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.16,
-        "temp": 22.97,
-        "current": 0.024
+        "peche_score": 6.9,
+        "peche_texte": "🎣 Conditions acceptables",
+        "wave": 0.31,
+        "temp": 20.58,
+        "current": 0.023
       },
-      "updated_at": "2026-12-29T22:57:03.437759",
+      "updated_at": "2026-12-30T04:02:10.551048",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.56,
-          "wind_ms": 4.7,
-          "wind_kn": 9.2,
-          "temp": 27.0,
-          "pop": 0,
-          "uvi": 7.5,
-          "peche_score": 8.1,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.36,
-          "wind_ms": 3.8,
-          "wind_kn": 7.4,
-          "temp": 28.0,
+          "wave": 0.34,
+          "wind_ms": 3.7,
+          "wind_kn": 7.2,
+          "temp": 27.9,
           "pop": 0,
           "uvi": 8.0,
-          "peche_score": 8.3,
+          "peche_score": 8.4,
           "securite_code": "safe"
         },
         {
@@ -1550,7 +1539,7 @@
           "wave": 0.36,
           "wind_ms": 3.8,
           "wind_kn": 7.4,
-          "temp": 29.2,
+          "temp": 29.1,
           "pop": 0,
           "uvi": 7.7,
           "peche_score": 8.1,
@@ -1599,6 +1588,17 @@
           "uvi": 6,
           "peche_score": 7.8,
           "securite_code": "safe"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 0.9,
+          "wind_ms": 6.0,
+          "wind_kn": 11.7,
+          "temp": 29.6,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 6.9,
+          "securite_code": "safe"
         }
       ]
     },
@@ -1610,48 +1610,37 @@
       "lon": -16.75,
       "openweather": {
         "source": "openweather",
-        "temp_air": 24.33,
-        "wind_speed": 3.18,
-        "wave_height": 0.25,
-        "humidity": 71,
-        "weather_id": 804,
-        "timestamp": "2026-12-29T22:56:35.626885"
+        "temp_air": 22.57,
+        "wind_speed": 5.18,
+        "wave_height": 0.67,
+        "humidity": 55,
+        "weather_id": 800,
+        "timestamp": "2026-12-30T04:01:38.478657"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
         "current_speed": 0.015,
-        "current_u": -0.005,
+        "current_u": -0.006,
         "current_v": 0.014,
-        "timestamp": "2026-12-29T22:56:35.574646"
+        "timestamp": "2026-12-30T04:01:37.894672"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.8,
+        "peche_score": 7.3,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.25,
-        "temp": 24.33,
+        "wave": 0.67,
+        "temp": 22.57,
         "current": 0.015
       },
-      "updated_at": "2026-12-29T22:57:06.505860",
+      "updated_at": "2026-12-30T04:02:10.359083",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 1.27,
-          "wind_ms": 7.2,
-          "wind_kn": 13.9,
-          "temp": 25.0,
-          "pop": 0,
-          "uvi": 7.5,
-          "peche_score": 6.9,
-          "securite_code": "caution"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.7,
-          "wind_ms": 5.3,
-          "wind_kn": 10.3,
+          "wave": 0.67,
+          "wind_ms": 5.2,
+          "wind_kn": 10.1,
           "temp": 25.3,
           "pop": 0,
           "uvi": 8.0,
@@ -1663,10 +1652,10 @@
           "wave": 1.0,
           "wind_ms": 6.4,
           "wind_kn": 12.4,
-          "temp": 24.5,
+          "temp": 24.6,
           "pop": 0,
           "uvi": 7.7,
-          "peche_score": 7.6,
+          "peche_score": 7.5,
           "securite_code": "safe"
         },
         {
@@ -1712,6 +1701,17 @@
           "uvi": 6,
           "peche_score": 7.3,
           "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.11,
+          "wind_ms": 6.7,
+          "wind_kn": 13.0,
+          "temp": 25.3,
+          "pop": 0,
+          "uvi": 6,
+          "peche_score": 7.2,
+          "securite_code": "caution"
         }
       ]
     },
@@ -1723,59 +1723,48 @@
       "lon": -16.75,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.25,
-        "wind_speed": 4.34,
-        "wave_height": 0.47,
-        "humidity": 68,
+        "temp_air": 22.71,
+        "wind_speed": 2.23,
+        "wave_height": 0.12,
+        "humidity": 66,
         "weather_id": 803,
-        "timestamp": "2026-12-29T22:56:35.623736"
+        "timestamp": "2026-12-30T04:01:38.674198"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.03,
-        "current_u": -0.004,
-        "current_v": 0.03,
-        "timestamp": "2026-12-29T22:56:35.576109"
+        "current_speed": 0.015,
+        "current_u": -0.003,
+        "current_v": 0.014,
+        "timestamp": "2026-12-30T04:01:37.895586"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.0,
+        "peche_score": 8.2,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.47,
-        "temp": 23.25,
-        "current": 0.03
+        "wave": 0.12,
+        "temp": 22.71,
+        "current": 0.015
       },
-      "updated_at": "2026-12-29T22:57:03.280831",
+      "updated_at": "2026-12-30T04:02:10.473357",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.8,
-          "wind_ms": 5.7,
-          "wind_kn": 11.0,
-          "temp": 28.6,
-          "pop": 0,
-          "uvi": 7.2,
-          "peche_score": 7.3,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.89,
-          "wind_ms": 6,
-          "wind_kn": 11.7,
-          "temp": 28.8,
+          "wave": 0.93,
+          "wind_ms": 6.1,
+          "wind_kn": 11.9,
+          "temp": 29.7,
           "pop": 0,
           "uvi": 7.2,
-          "peche_score": 7.0,
+          "peche_score": 6.8,
           "securite_code": "safe"
         },
         {
           "dt": 1798722000,
-          "wave": 1.48,
+          "wave": 1.46,
           "wind_ms": 7.7,
-          "wind_kn": 15.0,
+          "wind_kn": 14.9,
           "temp": 29,
           "pop": 0,
           "uvi": 6.7,
@@ -1784,46 +1773,57 @@
         },
         {
           "dt": 1798808400,
-          "wave": 1.4,
+          "wave": 1.38,
           "wind_ms": 7.5,
-          "wind_kn": 14.6,
-          "temp": 27.5,
+          "wind_kn": 14.5,
+          "temp": 27.3,
           "pop": 0,
           "uvi": 6.9,
-          "peche_score": 6.2,
-          "securite_code": "caution"
-        },
-        {
-          "dt": 1798894800,
-          "wave": 0.71,
-          "wind_ms": 5.3,
-          "wind_kn": 10.4,
-          "temp": 29.9,
-          "pop": 0,
-          "uvi": 7.7,
-          "peche_score": 7.2,
-          "securite_code": "safe"
-        },
-        {
-          "dt": 1798981200,
-          "wave": 1.3,
-          "wind_ms": 7.2,
-          "wind_kn": 14.1,
-          "temp": 28.0,
-          "pop": 0,
-          "uvi": 7.4,
           "peche_score": 6.3,
           "securite_code": "caution"
         },
         {
+          "dt": 1798894800,
+          "wave": 1.01,
+          "wind_ms": 6.4,
+          "wind_kn": 12.4,
+          "temp": 31.5,
+          "pop": 0,
+          "uvi": 7.7,
+          "peche_score": 6.3,
+          "securite_code": "caution"
+        },
+        {
+          "dt": 1798981200,
+          "wave": 0.42,
+          "wind_ms": 4.1,
+          "wind_kn": 8.0,
+          "temp": 29.4,
+          "pop": 0,
+          "uvi": 7.4,
+          "peche_score": 8.0,
+          "securite_code": "safe"
+        },
+        {
           "dt": 1799067600,
-          "wave": 1.11,
-          "wind_ms": 6.7,
-          "wind_kn": 13.0,
+          "wave": 1.33,
+          "wind_ms": 7.3,
+          "wind_kn": 14.2,
+          "temp": 29.7,
+          "pop": 0,
+          "uvi": 8,
+          "peche_score": 5.9,
+          "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.2,
+          "wind_ms": 7.0,
+          "wind_kn": 13.5,
           "temp": 29.6,
           "pop": 0,
           "uvi": 8,
-          "peche_score": 6.4,
+          "peche_score": 6.2,
           "securite_code": "caution"
         }
       ]
@@ -1836,107 +1836,107 @@
       "lon": -16.95,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.89,
-        "wind_speed": 5.08,
-        "wave_height": 0.64,
-        "humidity": 68,
+        "temp_air": 23.31,
+        "wind_speed": 4.7,
+        "wave_height": 0.55,
+        "humidity": 74,
         "weather_id": 804,
-        "timestamp": "2026-12-29T22:56:35.624411"
+        "timestamp": "2026-12-30T04:01:38.440641"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.029,
-        "current_u": 0.019,
-        "current_v": 0.022,
-        "timestamp": "2026-12-29T22:56:35.577702"
+        "current_speed": 0.016,
+        "current_u": 0.016,
+        "current_v": 0.0,
+        "timestamp": "2026-12-30T04:01:37.896511"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.0,
+        "peche_score": 7.8,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.64,
-        "temp": 23.89,
-        "current": 0.029
+        "wave": 0.55,
+        "temp": 23.31,
+        "current": 0.016
       },
-      "updated_at": "2026-12-29T22:57:03.390665",
+      "updated_at": "2026-12-30T04:02:10.926973",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.96,
-          "wind_ms": 6.2,
-          "wind_kn": 12.1,
-          "temp": 25.4,
-          "pop": 0,
-          "uvi": 7.5,
-          "peche_score": 7.5,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.76,
-          "wind_ms": 5.5,
-          "wind_kn": 10.7,
-          "temp": 25.6,
+          "wave": 0.95,
+          "wind_ms": 6.2,
+          "wind_kn": 12.0,
+          "temp": 25.8,
           "pop": 0,
           "uvi": 8,
-          "peche_score": 7.9,
+          "peche_score": 7.4,
           "securite_code": "safe"
         },
         {
           "dt": 1798722000,
-          "wave": 1.29,
-          "wind_ms": 7.2,
-          "wind_kn": 14.0,
+          "wave": 1.49,
+          "wind_ms": 7.7,
+          "wind_kn": 15.0,
           "temp": 25.3,
           "pop": 0,
           "uvi": 7.7,
-          "peche_score": 6.8,
+          "peche_score": 6.4,
           "securite_code": "caution"
         },
         {
           "dt": 1798808400,
-          "wave": 1.11,
-          "wind_ms": 6.7,
-          "wind_kn": 13.0,
-          "temp": 24.4,
+          "wave": 1.16,
+          "wind_ms": 6.8,
+          "wind_kn": 13.3,
+          "temp": 24.6,
           "pop": 0,
           "uvi": 6.7,
-          "peche_score": 7.3,
+          "peche_score": 7.2,
           "securite_code": "caution"
         },
         {
           "dt": 1798894800,
-          "wave": 0.8,
-          "wind_ms": 5.7,
-          "wind_kn": 11.0,
-          "temp": 26.2,
+          "wave": 1.04,
+          "wind_ms": 6.5,
+          "wind_kn": 12.6,
+          "temp": 26.5,
           "pop": 0,
           "uvi": 7.8,
-          "peche_score": 7.7,
-          "securite_code": "safe"
+          "peche_score": 7.1,
+          "securite_code": "caution"
         },
         {
           "dt": 1798981200,
-          "wave": 0.68,
-          "wind_ms": 5.2,
-          "wind_kn": 10.1,
-          "temp": 25.7,
+          "wave": 0.43,
+          "wind_ms": 4.1,
+          "wind_kn": 8.0,
+          "temp": 25.6,
           "pop": 0,
           "uvi": 7.5,
-          "peche_score": 8.0,
+          "peche_score": 8.6,
           "securite_code": "safe"
         },
         {
           "dt": 1799067600,
-          "wave": 1.13,
-          "wind_ms": 6.7,
-          "wind_kn": 13.1,
+          "wave": 1.96,
+          "wind_ms": 8.9,
+          "wind_kn": 17.3,
+          "temp": 26.0,
+          "pop": 0,
+          "uvi": 8,
+          "peche_score": 5.3,
+          "securite_code": "warning"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 1.2,
+          "wind_ms": 7.0,
+          "wind_kn": 13.5,
           "temp": 25.9,
           "pop": 0,
           "uvi": 8,
-          "peche_score": 7.0,
+          "peche_score": 6.9,
           "securite_code": "caution"
         }
       ]
@@ -1949,60 +1949,49 @@
       "lon": -16.74,
       "openweather": {
         "source": "openweather",
-        "temp_air": 23.62,
-        "wind_speed": 3.81,
-        "wave_height": 0.36,
-        "humidity": 65,
+        "temp_air": 22.84,
+        "wind_speed": 3.84,
+        "wave_height": 0.37,
+        "humidity": 72,
         "weather_id": 804,
-        "timestamp": "2026-12-29T22:56:35.629589"
+        "timestamp": "2026-12-30T04:01:38.519095"
       },
       "copernicus": {
         "source": "copernicus",
         "sst": null,
-        "current_speed": 0.011,
+        "current_speed": 0.01,
         "current_u": 0.007,
-        "current_v": 0.009,
-        "timestamp": "2026-12-29T22:56:35.579230"
+        "current_v": -0.007,
+        "timestamp": "2026-12-30T04:01:37.897329"
       },
       "indices": {
         "securite_texte": "🟢 FAVORABLE — Mer calme",
         "securite_code": "safe",
-        "peche_score": 8.3,
+        "peche_score": 7.9,
         "peche_texte": "🎣 Excellentes conditions de pêche",
-        "wave": 0.36,
-        "temp": 23.62,
-        "current": 0.011
+        "wave": 0.37,
+        "temp": 22.84,
+        "current": 0.01
       },
-      "updated_at": "2026-12-29T22:57:03.233724",
+      "updated_at": "2026-12-30T04:02:10.423268",
       "forecast_7j": [
         {
-          "dt": 1798549200,
-          "wave": 0.7,
-          "wind_ms": 5.3,
-          "wind_kn": 10.4,
-          "temp": 27.6,
-          "pop": 0,
-          "uvi": 7.5,
-          "peche_score": 7.7,
-          "securite_code": "safe"
-        },
-        {
           "dt": 1798635600,
-          "wave": 0.72,
-          "wind_ms": 5.4,
-          "wind_kn": 10.5,
-          "temp": 27.5,
+          "wave": 0.78,
+          "wind_ms": 5.6,
+          "wind_kn": 10.9,
+          "temp": 27.7,
           "pop": 0,
           "uvi": 8,
-          "peche_score": 7.6,
+          "peche_score": 7.5,
           "securite_code": "safe"
         },
         {
           "dt": 1798722000,
-          "wave": 1.46,
-          "wind_ms": 7.7,
-          "wind_kn": 14.9,
-          "temp": 28.6,
+          "wave": 1.44,
+          "wind_ms": 7.6,
+          "wind_kn": 14.8,
+          "temp": 28.4,
           "pop": 0,
           "uvi": 7.7,
           "peche_score": 5.9,
@@ -2010,46 +1999,57 @@
         },
         {
           "dt": 1798808400,
-          "wave": 0.93,
-          "wind_ms": 6.1,
-          "wind_kn": 11.9,
-          "temp": 26.5,
+          "wave": 0.98,
+          "wind_ms": 6.3,
+          "wind_kn": 12.2,
+          "temp": 26.4,
           "pop": 0,
           "uvi": 6.7,
-          "peche_score": 7.4,
+          "peche_score": 7.3,
           "securite_code": "safe"
         },
         {
           "dt": 1798894800,
-          "wave": 0.61,
-          "wind_ms": 4.9,
-          "wind_kn": 9.6,
-          "temp": 28.7,
+          "wave": 0.85,
+          "wind_ms": 5.8,
+          "wind_kn": 11.4,
+          "temp": 29.8,
           "pop": 0,
           "uvi": 7.8,
-          "peche_score": 7.6,
+          "peche_score": 6.9,
           "securite_code": "safe"
         },
         {
           "dt": 1798981200,
-          "wave": 0.54,
-          "wind_ms": 4.7,
-          "wind_kn": 9.0,
-          "temp": 26.9,
+          "wave": 0.4,
+          "wind_ms": 4.0,
+          "wind_kn": 7.8,
+          "temp": 27.5,
           "pop": 0,
           "uvi": 7.5,
-          "peche_score": 8.1,
+          "peche_score": 8.3,
           "securite_code": "safe"
         },
         {
           "dt": 1799067600,
-          "wave": 0.86,
-          "wind_ms": 5.9,
-          "wind_kn": 11.5,
-          "temp": 28.7,
+          "wave": 1.06,
+          "wind_ms": 6.5,
+          "wind_kn": 12.7,
+          "temp": 29.2,
           "pop": 0,
           "uvi": 8,
-          "peche_score": 7.1,
+          "peche_score": 6.6,
+          "securite_code": "caution"
+        },
+        {
+          "dt": 1799154000,
+          "wave": 0.74,
+          "wind_ms": 5.5,
+          "wind_kn": 10.6,
+          "temp": 28.6,
+          "pop": 0,
+          "uvi": 8,
+          "peche_score": 7.4,
           "securite_code": "safe"
         }
       ]
